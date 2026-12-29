@@ -39,14 +39,14 @@ Actions:
 ## Precompiled Binaries
 You can compile precompiled binaries for Windows, Linux, and macOS. They will be generated in the project root folder inside the following directories:
 * `Windows/` - Standalone build for Windows (contains `Supercell.ArxanUnprotector.exe` and `capstone.dll`).
-* `lINUX/` - Standalone build for Linux (contains `Supercell.ArxanUnprotector` and `libcapstone.so`).
-* `MacOS/` - Standalone build for macOS (contains `Supercell.ArxanUnprotector` and `libcapstone.dylib`).
+* `Linux/` - Standalone build for Linux (contains `Supercell.ArxanUnprotector` and `libcapstone.so`).
+* `macOS/` - Standalone build for macOS (contains `Supercell.ArxanUnprotector` and `libcapstone.dylib`).
 
 ## Building
 To publish the standalone builds yourself, run the following commands from the root directory:
 * **Windows**: `dotnet publish Supercell.ArxanUnprotector/Supercell.ArxanUnprotector.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o Windows`
-* **Linux**: `dotnet publish Supercell.ArxanUnprotector/Supercell.ArxanUnprotector.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -o lINUX`
-* **macOS**: `dotnet publish Supercell.ArxanUnprotector/Supercell.ArxanUnprotector.csproj -c Release -r osx-x64 --self-contained true -p:PublishSingleFile=true -o MacOS`
+* **Linux**: `dotnet publish Supercell.ArxanUnprotector/Supercell.ArxanUnprotector.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -o Linux`
+* **macOS**: `dotnet publish Supercell.ArxanUnprotector/Supercell.ArxanUnprotector.csproj -c Release -r osx-x64 --self-contained true -p:PublishSingleFile=true -o macOS`
 
 ## Contact
 You can contact the original author on Discord: ```mimi8297```.

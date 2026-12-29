@@ -4,5 +4,5 @@
 bin/
 obj/
 Windows/
-lINUX/
-MacOS/
+Linux/
+maOS/
