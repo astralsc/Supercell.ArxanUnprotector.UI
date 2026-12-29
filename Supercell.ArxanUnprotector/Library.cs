@@ -53,6 +53,8 @@ public abstract class Library
     private EncryptedStringKey? _encryptedStringKey;
     protected DataSectionRange[] _dataSectionRanges;
 
+    internal static ReadOnlySpan<byte> Wutf8Table => _wutf8Table;
+
     public int FileSize => _fileData.Length;
     public int MemorySize => _memoryData.Length;
 

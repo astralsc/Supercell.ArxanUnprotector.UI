@@ -5,7 +5,7 @@ using System.Runtime.InteropServices;
 
 public unsafe struct InstructionBytes
 {
-    private const int InstructionBytesCount = 8;
+    private const int InstructionBytesCount = 16;
     
     private fixed byte _content[InstructionBytesCount];
     private readonly int _length;

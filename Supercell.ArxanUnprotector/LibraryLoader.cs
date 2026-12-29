@@ -6,7 +6,7 @@ public static class LibraryLoader
 {
     public static Library Load(string path)
     {
-        if (path.EndsWith(".so"))
+        if (path.EndsWith(".so", StringComparison.OrdinalIgnoreCase))
             return ELFReader.CheckELFType(path) == Class.Bit64 ? new Android64Library(path) : new AndroidLibrary(path);
 
         return new iOS64Library(path);
