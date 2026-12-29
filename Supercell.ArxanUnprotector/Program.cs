@@ -42,6 +42,7 @@ class Program
             "update-crc" => new UpdateChecksumsAction(),
             "decrypt" => new DecryptStringsAction(),
             "encrypt" => new EncryptStringsAction(),
+            "bypass-gamemain" => new BypassCreateGameMainAction(),
             _ => null
         };
         
